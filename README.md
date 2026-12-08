@@ -5,6 +5,14 @@
 A local agent that tidies up your Downloads folder, built on the **OpenWorker Harness SDK**.
 Um agente local que arruma sua pasta de downloads, feito com o **OpenWorker Harness SDK**.
 
+> **Where it came from.** This project grew out of what I learned in [**Agent Harness Engineering: Build an agent by wrapping an LLM with a harness**](https://www.deeplearning.ai/courses/agent-harness-engineering), a DeepLearning.AI short course taught by Andrew Ng. The course builds a Downloads organizer with tools, guardrails, approvals and memory. Roc Kondo starts from that exercise and adds local OCR, photo analysis, live progress and its own interface.
+>
+> **De onde veio.** Este projeto nasceu dos aprendizados do curso [**Agent Harness Engineering: Build an agent by wrapping an LLM with a harness**](https://www.deeplearning.ai/courses/agent-harness-engineering), um curso curto da DeepLearning.AI ministrado por Andrew Ng. O curso constrói um organizador de downloads com ferramentas, salvaguardas, aprovações e memória. O Roc Kondo parte desse exercício e acrescenta OCR local, análise de fotos, progresso em tempo real e uma interface própria.
+>
+> **Andrew Ng** is one of the leading names in AI education. He founded DeepLearning.AI, co-founded Coursera, was a founding lead of Google Brain and chief scientist at Baidu, and is an adjunct professor at Stanford.
+>
+> **Andrew Ng** é uma das maiores referências em ensino de IA. Fundou a DeepLearning.AI, é cofundador do Coursera, foi um dos fundadores do Google Brain e cientista-chefe do Baidu, e é professor adjunto em Stanford.
+
 <p align="center">
   <img src="docs/screenshots/01-inicio.png" alt="Roc Kondo home screen" width="720">
 </p>
