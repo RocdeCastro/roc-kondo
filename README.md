@@ -208,3 +208,9 @@ npm start                # http://localhost:4321
 - **Estado**: o harness guarda o estado em `.state/`.
 - **Preferências salvas**: ficam em `.state/`, no escopo de memória `local/file-organizer/preferences`, compartilhado por todas as arrumações.
 - **Para recomeçar do zero**: defina outro `MEMORY_SCOPE` no `.env` (por exemplo `local/file-organizer/preferences-2`) e reinicie.
+
+---
+
+## License · Licença
+
+[MIT](LICENSE) © 2026 Roc de Castro
